@@ -23,7 +23,7 @@
 
 <p align="center">
   <a href="https://razetech-pk.netlify.app"><img src="assets/card-razetech.svg" width="400" alt="RazeTech: e-commerce storefront and admin for a tech retailer. Next.js, TypeScript, Firestore. Live." /></a>
-  <a href="https://meha-tracker.vercel.app"><img src="assets/card-meha-tracker.svg" width="400" alt="MEHA Tracker: shared weight and calorie tracker for friend groups. Next.js 15, Supabase. Live." /></a>
+  <a href="https://meha-tracker.vercel.app"><img src="assets/card-wiwi.svg" width="400" alt="Wiwi: shared weight and calorie tracker for friend groups. Next.js 16, Supabase. Live." /></a>
 </p>
 <p align="center">
   <img src="assets/card-elder-ring.svg" width="400" alt="Elder Ring: real-time AI monitoring for elderly care. Python, YOLOv8, Flutter, Firebase. Final year project." />

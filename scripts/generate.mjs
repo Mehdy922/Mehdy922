@@ -390,15 +390,15 @@ const PROJECTS = [
     live: "razetech-pk.netlify.app",
   },
   {
-    file: "card-meha-tracker.svg",
-    name: "MEHA Tracker",
+    file: "card-wiwi.svg",
+    name: "Wiwi",
     tagline: "Shared weight + calorie tracker for friend groups",
     lines: [
       "Log daily weight and calories, set a goal, and see who is",
       "closest to their target. Email and password auth on Supabase,",
       "with Postgres row-level security.",
     ],
-    stack: ["Next.js 15", "Supabase", "Postgres RLS", "Recharts"],
+    stack: ["Next.js 16", "Supabase", "Postgres RLS", "Recharts"],
     live: "meha-tracker.vercel.app",
   },
   {
